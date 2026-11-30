@@ -1,0 +1,7 @@
+{
+  "category": "Breakdown of code",
+  "text": "The file still has the structure I described, so here is the five-sentence version:\n\nThe code models a 3.6 L Cayenne engine as an air-standard Otto cycle with cold-air properties. At each boost ratio from 1.0 to 2.0, the compressor raises the intake air temperature using a 0.75 isentropic efficiency, and an optional 0.75-effective intercooler cools it again. The compression ratio is set to the largest value, no higher than the stock 12.3, that keeps end-of-compression temperature at or below stock and peak pressure at or below 1.25 times stock. The cycle then adds a fixed heat input (set by the 2,800 K target), finds the net work, and subtracts any pumping loss from exhaust back-pressure set by the turbine energy balance. Air mass flow comes from volumetric efficiency, and power is scaled so the stock engine gives exactly 216.3 kW. The results (power, BMEP, efficiencies, fuel flow, BSFC and fuel economy relative to stock) are then compared against the 2016 twin-turbo GTS.",
+  "tag": "helpful",
+  "timestamp": "2026-11-23T20:36:18.486202",
+  "session_id": "20261123_202630"
+}

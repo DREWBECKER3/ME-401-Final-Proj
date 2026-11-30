@@ -1,0 +1,7 @@
+{
+  "category": "MPG comparison",
+  "text": "The stock-car figures are in, and the comparison is now concrete.\n\n- **Stock 2009 Cayenne:** The Edmunds page gives the Tiptronic 3.6 (all-wheel drive) at 14 city, 20 highway and 16 combined. It is now reference 12.\n- **Converted car:** Applying the model's 0.941 ratio at the GTS power match gives roughly 13 city, 19 highway and 15 combined.\n- **GTS:** The 2016 GTS is 19 combined, or 16 city and 23 highway on the page as I read it. That makes the converted car about 20% below the factory GTS at the same power.\n- **Where it appears:** The Discussion's fuel-economy paragraph carries the comparison and says it's approximate. The model's ratio comes from full-load fuel consumption and is applied to rated mpg. The efficiency bullet in Recommendations now says the cost is modest against stock but not against the GTS.\n\nEdmunds still shows the 2016 GTS differently from your 19 city and 24 highway. The 2009 page matched the format you described, so check the 2016 page once more and tell me if the numbers differ.",
+  "tag": "helpful",
+  "timestamp": "2026-11-29T18:18:50.573035",
+  "session_id": "20261129_181151"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "1st response - MP1",
+  "text": "This is a great real-world scenario for the CH16 assignment \u2014 a curtain exposed to 1800\u00b0F on one side, with room air at 120\u00b0F far away on the other. But before I build the model, I need to flag something important:\n\n**The math is currently underdetermined.** Steady-state energy balance gives us *one* equation (heat conducted through the curtain = heat convected away from its cold face into the room), but we have *two* unknowns we're trying to solve for (k and h) plus an unknown curtain cold-face surface temperature. One equation can't solve for two material properties simultaneously \u2014 I need one more piece of information to close the system (most commonly: curtain thickness, since that's what lets us split the \"total resistance\" between the conduction term and the convection term).\n\nA few quick questions will let me set this up correctly instead of guessing and giving you numbers that could be off by 10x:\n\nDo you know (or can estimate) the curtain's thickness?\n\nWas the room air moving (fans/HVAC) or still during the 2-hour test?\n\nIs 120\u00b0F the only temperature you have on the room side, or do you also have the curtain's cold-face surface temperature?",
+  "tag": "helpful",
+  "timestamp": "2026-09-07T19:33:22.703166",
+  "session_id": "20260907_191512"
+}
