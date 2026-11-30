@@ -1,0 +1,36 @@
+{
+  "intent": "I'm trying to get MP3 done by giving Claude as much information on the front end as possible in order to make sure I don't use all of my prompts and get a good prompt outcome.",
+  "own_understanding": "See previous note.",
+  "inputs": [
+    {
+      "type": "input",
+      "index": 1,
+      "text": "I have another heat transfer paper I need to do, you should look at some of the previous projects to see the same sort of format I'm looking for. I'll paste over the assignment now, \n \n\n \nCH18: Transient Heat Conduction\nExamples: cooling a beverage, food thermal processing, battery heating/cooling, quenching, electronics thermal response.\nCore requirement: Use lumped capacitance (check the Biot number first) or a transient conduction solution; produce a temperature-vs-time plot.\nOptimize/sweep: material thickness, initial temperature, or convection coefficient. Show effect on time-to-target-temperature.\n \nRigor\n\u2022    Model one specific, bounded scenario with real numbers \n\u2022    Apply the correct governing equation(s) for the chapter\n\u2022    State assumptions as a short bullet list\n\u2022    Sweep one design variable and show its effect on one output \n\u2022    Result should be physically plausible \n\nDeliverables \n\u2022    One-page write-up: what you modeled and why (2\u20134 sentences), your approach: equations, assumptions, swept variable (3\u20135 sentences or bullets), and what you found (2\u20134 sentences).\n\u2022    1\u20133 screenshots of your plot(s) or output table, embedded on the page.\n\u2022   Open Science Logs documenting AI use\n \n\n \nIn this scenario I'm using the heating of a 12oz can of soda from 40 degrees to room temp or 72 F. Assume that the soda is just water and the can is just a generic aluminum can with dimensions found online. also assume that it is sitting on a 1\" thick wood table so there is conduction and convection. we will sweep the starting temp from 32 to 55 F to show the effect on time to target temp. attached is a systems map showing the formulas and concepts from this chapter, as well as a starting guide helping to show what is needed.",
+      "timestamp": "2026-09-28T18:36:53.248958"
+    },
+    {
+      "type": "note",
+      "index": null,
+      "text": "Claude apparently does not have access to past chats, so asking it to look at those didn't help.",
+      "timestamp": "2026-09-28T18:37:56.463027"
+    },
+    {
+      "type": "input",
+      "index": 2,
+      "text": "I liked the way you handled the asymptotic 72 degrees, for the radiation we can ignore it because the professor said so in class, that's my mistake, if you can rewrite it including the assumption that radiation can be ignored.",
+      "timestamp": "2026-09-28T18:38:07.882330"
+    },
+    {
+      "type": "note",
+      "index": null,
+      "text": "ignoring the radiation and condensation dramatically affects the output of how long it takes the can to warm up so the given final answer is not exactly indicative of the real time to warm up the can.",
+      "timestamp": "2026-09-28T18:39:22.815508"
+    }
+  ],
+  "timestamp": "2026-09-28T18:02:31.905853",
+  "reflection_outcome": "Claude was able to take all of the data I threw at it as well as the assignment information to make a close to complete draft of MP3.",
+  "reflection_errors": "Claude cannot access previous chats or form a memory- probably for the best, maybe in the future I need to just continue down the same chat.",
+  "reflection_surprises": "I'm definitely improving at setting up the prompts, this time it only took two inputs to get a product I was happy with taking over and finishing myself.",
+  "reflection_timestamp": "2026-09-28T18:43:07.186599",
+  "course_title": "Systems Thinking and Open Science"
+}
