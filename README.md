@@ -1,6 +1,6 @@
 # Heat Transfer Analysis of Turbo Effects on Otto Cycle
  
-**Determmining viability of adding a turbocharger to my 2009 Porsche Cayenne 3.6 VR6**
+**Determining viability of adding a turbocharger to my 2009 Porsche Cayenne 3.6 VR6**
  
 ---
 ## Project Overview
